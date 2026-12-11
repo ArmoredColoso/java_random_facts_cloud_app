@@ -28,3 +28,6 @@ jobs:
         context: .
         push: true
         tags: ${{ secrets.DOCKER_USERNAME }}/java_cloud_app:latest
+
+    - name: Trigger Render Deploy
+      run: curl -fsS "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
