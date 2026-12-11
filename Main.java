@@ -33,7 +33,7 @@ public class Main {
         server.createContext("/", exchange -> {
             String fact = getRandomFact();
             String html = "<!DOCTYPE html><html><body style='font-family:sans-serif;max-width:600px;margin:50px auto;text-align:center;'>"
-                    + "<h1>Java Programming I &mdash; Cloud App</h1>"
+                    + "<h1>Java Programming I &mdash; Cloud App New</h1>"
                     + "<p style='font-size:1.2em;padding:20px;background:#f0f4f8;border-radius:8px;'>" + fact + "</p>"
                     + "<button onclick='location.reload()' style='padding:10px 20px;font-size:1em;cursor:pointer;'>New Fact</button>"
                     + "</body></html>";
